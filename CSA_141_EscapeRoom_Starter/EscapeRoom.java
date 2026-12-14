@@ -136,7 +136,7 @@ public class EscapeRoom
         System.out.println("Valid commands:");
         System.out.println("Move: right (r), left (l), up (u), down (d)");
         System.out.println("Jump: jump (jr), jumpleft (jl), jumpup (ju), jumpdown (jd)");
-        System.out.println("Actions: pickup (p), spring (s), replay, help (?), quit (q)");
+        System.out.println("Actions: pickup (p), spring (s), replay, help (?), end/quit (q)");
       }
 
 
@@ -150,8 +150,8 @@ public class EscapeRoom
       }
 
 
-      // quit game
-      else if (input.equals("quit") || input.equals("q"))
+      // end game
+      else if (input.equals("end") || input.equals("quit") || input.equals("q"))
       {
         play = false;
       }
@@ -173,5 +173,3 @@ public class EscapeRoom
     System.out.println("steps=" + game.getSteps());
   }
 }
-
-
